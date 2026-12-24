@@ -6,28 +6,22 @@ A video editor you can use by hand, or by asking Claude Code or Codex.
 
 ## What you need
 
-
-
-Windows 10 or 11, 64-bit.
-FFmpeg, a free video tool. Setup offers to install it for you.
-Claude Code or Codex, if you want an agent to edit with you.
-No graphics card is required. A recent NVIDIA card makes exports faster.
-
+- Windows 10 or 11, 64-bit.
+- FFmpeg, a free video tool. Setup offers to install it for you.
+- Claude Code or Codex, if you want an agent to edit with you.
+- No graphics card is required. A recent NVIDIA card makes exports faster.
 
 ## Set up
 
-
-1. Unzip this folder somewhere it can stay, such as Documents.
+1. Unzip `Slate-for-Windows.zip` somewhere it can stay, such as Documents.
    Don't run it from inside the zip.
-2. Double-click Setup.cmd and answer its questions.
+2. Double-click `Setup.cmd` and answer its questions.
    Windows may say it "protected your PC", because this app isn't signed.
    If you got the zip straight from the person who made it, choose
    More info, then Run anyway. If you're not sure, ask them first.
 3. Close Claude Code or Codex and open it again.
 
-
 ## Try it
-
 
 Ask your agent:
 
@@ -37,9 +31,7 @@ Ask your agent:
 Your films are kept in a folder called Slate Projects, inside your
 Windows user folder. Each one has its own exports folder.
 
-
 ## Make something real
-
 
     Use Slate to make a 30 second video for Instagram from the clips in
     C:\Users\me\Videos\Trip. Look through them first, then tell me your
@@ -48,18 +40,14 @@ Windows user folder. Each one has its own exports folder.
 Slate links to your clips and never changes them. Keep them where they
 are while you work on the film.
 
-
 ## Edit by hand
 
-
-Double-click Slate.exe, or ask your agent to open the film in Slate.
+Double-click `Slate.exe`, or ask your agent to open the film in Slate.
 Space plays. S splits. Ctrl+Z undoes. Ctrl+I imports.
 If you change a film by hand, save it, then ask your agent to take your
 changes back.
 
-
 ## Good to know
-
 
 This copy leaves out animated motion cards, isometric drawings, cutting
 a person out of the background, and the offline AI model. They need
@@ -71,5 +59,4 @@ Captions need Node.js 22 or newer, and Edge or Chrome.
 When you record your camera or voice, keep takes short. If Slate or the
 PC crashes during a recording, that take can be lost.
 
-To remove Slate, run "claude mcp remove slate" or "codex mcp remove
-slate", then delete this folder. Your films stay in Slate Projects.
+To remove Slate, run `claude mcp remove slate` or `codex mcp remove slate`, then delete this folder. Your films stay in Slate Projects.
