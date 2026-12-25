@@ -47,6 +47,18 @@ Space plays. S splits. Ctrl+Z undoes. Ctrl+I imports.
 If you change a film by hand, save it, then ask your agent to take your
 changes back.
 
+## Update
+
+Double-click `Update.cmd`, or choose Check for updates in Slate's … menu.
+You can also ask your agent to update Slate. It shows what's new and asks
+before it changes anything. Your films stay as they are, and the version
+you had is kept in the folder called `previous version`. To go back to it,
+ask your agent to undo the Slate update.
+
+If you have 0.1.0 or 0.1.1, there is no `Update.cmd` yet. Close Slate,
+download the zip once more and unzip it over the same folder, choosing to
+replace the files.
+
 ## Good to know
 
 This copy leaves out animated motion cards, isometric drawings, cutting
