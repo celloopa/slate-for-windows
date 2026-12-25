@@ -56,7 +56,9 @@ transitions and recording are here.
 
 Captions need Node.js 22 or newer, and Edge or Chrome.
 
-When you record your camera or voice, keep takes short. If Slate or the
-PC crashes during a recording, that take can be lost.
+If Slate, the camera or the PC stops during a recording, Slate keeps what
+it had. Look in `%LOCALAPPDATA%\Flatbed\Projects` for a folder called
+Interrupted take, inside a folder ending in `.recordings`. You can link the
+video and sound in it like any other file.
 
 To remove Slate, run `claude mcp remove slate` or `codex mcp remove slate`, then delete this folder. Your films stay in Slate Projects.
